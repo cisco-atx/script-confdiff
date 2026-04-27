@@ -1,0 +1,57 @@
+<style>
+    .config-content {
+        height: 600px;
+        resize: none;
+        line-height: 1.5;
+        font-size: 12px;
+        font-family: "GoogleSansCode";
+    }
+
+</style>
+
+
+<div style="display: flex; gap: 10px;">
+    <!-- Pre Section -->
+    <section style="display: flex; flex: 1; flex-direction: column;">
+        <!-- Section Title -->
+        <h4 style="margin: 6px;">Pre</h4>
+        <textarea
+                id="pre"
+                name="pre"
+                class="config-content"
+                required
+        ></textarea>
+        <button type="button" style="width: 100px; margin-top: 10px;" onclick="document.getElementById('pre-file').click()">Browse
+        </button>
+        <input type="file" id="pre-file" style="display: none;" accept=".txt" onchange="loadFileContent(event, 'pre')">
+    </section>
+
+    <!-- Post Section -->
+    <section style="display: flex; flex: 1; flex-direction: column;">
+        <!-- Section Title -->
+        <h4 style="margin: 6px;">Post</h4>
+        <textarea
+                id="post"
+                name="post"
+                class="config-content"
+                required
+        ></textarea>
+        <button type="button" style="width: 100px; margin-top: 10px;" onclick="document.getElementById('post-file').click()">Browse
+        </button>
+        <input type="file" id="post-file" style="display: none;" accept=".txt"
+               onchange="loadFileContent(event, 'post')">
+    </section>
+</div>
+
+<script>
+    function loadFileContent(event, target) {
+        const file = event.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById(target).value = e.target.result;
+            };
+            reader.readAsText(file);
+        }
+    }
+</script>
