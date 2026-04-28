@@ -1,5 +1,5 @@
 """
-Configuration Differencing Tool
+Text Compare Tool
 
 This script compares two configuration files and generates an HTML report highlighting the differences.
 It identifies added, removed, changed, and unchanged lines, and presents them in a user-friendly format.
@@ -713,14 +713,14 @@ class DiffRenderer:
 
 def run_diff(pre, post, ctx):
     """Run the configuration diff process and generate an HTML report."""
-    ctx.log(f"Comparing configurations...")
+    ctx.log(f"Comparing text...")
     differ = ConfigDiffer(post, pre)
     differ.compare()
 
-    ctx.log(f"Saving diff report...")
+    ctx.log(f"Saving report...")
     renderer = DiffRenderer(differ)
     renderer.render()
 
-    filename = f"ConfDiff_{datetime.now():%Y-%m-%d_%H.%M}.html"
+    filename = f"TextCompare_{datetime.now():%Y-%m-%d_%H.%M}.html"
     renderer.save(os.path.join(ctx.output_dir, filename))
 

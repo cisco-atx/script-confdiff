@@ -1,7 +1,7 @@
 """
 ConfDiff routes module.
 
-Provides the ConfDiffScript class for handling configuration difference operations.
+Provides the TextCompareScript class for handling configuration difference operations.
 
 File path: routes.py
 """
@@ -16,17 +16,17 @@ from .workers import run_diff
 logger = logging.getLogger(__name__)
 
 
-class ConfDiffScript:
+class TextCompareScript:
 
     meta = {
-        "name": "ConfDiff",
+        "name": "Text Compare",
         "version": "1.0.0",
         "description": "Compares two configuration files and highlights the differences.",
         "icon": "text_compare",
     }
 
     def __init__(self, ctx=None):
-        """Initialize ConfDiffScript with context."""
+        """Initialize TextCompareScript with context."""
         self.ctx = ctx
 
     @classmethod
@@ -51,7 +51,7 @@ class ConfDiffScript:
             raise
 
     def run(self, inputs):
-        """Run the ConfDiff script with the provided inputs."""
+        """Run the TextCompare script with the provided inputs."""
         if not inputs.get("pre"):
             self.ctx.error("No pre configuration provided")
             return

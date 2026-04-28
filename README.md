@@ -1,7 +1,7 @@
-# ConfDiff
+# TextCompare
 
 ## Overview  
-**ConfDiff** is a tool used to compare two network configuration files and generate a structured, interactive HTML report highlighting their differences. It helps engineers quickly identify changes between pre- and post-migration configurations for validation, auditing, and troubleshooting.  
+**TextCompare** is a tool used to compare two network configuration files and generate a structured, interactive HTML report highlighting their differences. It helps engineers quickly identify changes between pre- and post-migration configurations for validation, auditing, and troubleshooting.  
 
 ## Features  
 - Compares two configuration files (base vs target).  
@@ -19,4 +19,4 @@
 - Post-Migration (Target Configuration)  
 
 ## Tags  
-`#ConfigDiff` `#Netmig` `#Automation` `#NetworkMigration` `#DiffTool` `#Cisco` `#Infrastructure` `#ConfigurationManagement` `#Validation` `#PreMigration` `#PostMigration`
+`#TextCompare` `#Netmig` `#Automation` `#NetworkMigration` `#DiffTool` `#Cisco` `#Infrastructure` `#ConfigurationManagement` `#Validation` `#PreMigration` `#PostMigration`
